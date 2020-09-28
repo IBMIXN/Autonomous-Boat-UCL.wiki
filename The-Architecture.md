@@ -1,0 +1,1 @@
+![Architecture Technology Stack](https://github.com/alexandar1000/MayFlower/blob/master/resources/ArchitectureTechStack.png)

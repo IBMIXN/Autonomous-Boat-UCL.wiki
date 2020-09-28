@@ -1,0 +1,1 @@
+The typical way of working with Docker is..
